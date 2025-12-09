@@ -1,0 +1,27 @@
+[
+  {
+    "url": "https://www.espn.com/nba/game/_/id/123456/lakers-celtics",
+    "parsed_at": "2025-12-09T04:27:57.244738",
+    "title": "Lakers Defeat Celtics 120-115 in Thrilling Overtime Battle",
+    "date": "2023-12-15",
+    "teams": [
+      "Boston Celtics",
+      "Los Angeles Lakers",
+      "Los Angeles LakersBoston Celtics"
+    ],
+    "content": "The Los Angeles Lakers secured a dramatic 120-115 overtime victory against the Boston Celtics on Thursday night at Staples Center. LeBron James led the way with 35 points, 10 rebounds, and 8 assists in a performance that will be remembered as one of his finest this season.The game was a back-and-forth affair from start to finish. The Celtics built an early 12-point lead in the first quarter behind hot shooting from Jayson Tatum, who finished with 28 points. However, the Lakers clawed back in the second quarter, outscoring Boston 32-18 to take a narrow halftime lead.Key moments in the fourth quarter included a game-tying three-pointer from Lakers guard Austin Reaves with 12 seconds remaining in regulation, sending the game to overtime tied at 108-108. In the extra period, Anthony Davis dominated inside, scoring 8 of his 24 points in the final five minutes.\"That was a playoff-level game,\" Lakers coach Darvin Ham said in the post-game press conference. \"Both teams played with incredible intensity. I'm proud of how our guys responded when we were down.\"The victory improves the Lakers to 16-10 on the season, while the Celtics fall to 18-8. Both teams are expected to be major players in the Eastern and Western Conference playoffs respectively.Player statistics were impressive across the board. For the Lakers, James (35/10/8), Davis (24/12/3), and Reaves (18/5/6) all contributed significantly. The Celtics were led by Tatum's 28 points, while Jaylen Brown added 22 points and 9 rebounds.",
+    "key_paragraphs": [
+      "The game was a back-and-forth affair from start to finish. The Celtics built an early 12-point lead in the first quarter behind hot shooting from Jayson Tatum, who finished with 28 points. However, the Lakers clawed back in the second quarter, outscoring Boston 32-18 to take a narrow halftime lead.",
+      "Key moments in the fourth quarter included a game-tying three-pointer from Lakers guard Austin Reaves with 12 seconds remaining in regulation, sending the game to overtime tied at 108-108. In the extra period, Anthony Davis dominated inside, scoring 8 of his 24 points in the final five minutes.",
+      "The Los Angeles Lakers secured a dramatic 120-115 overtime victory against the Boston Celtics on Thursday night at Staples Center. LeBron James led the way with 35 points, 10 rebounds, and 8 assists in a performance that will be remembered as one of his finest this season.",
+      "Player statistics were impressive across the board. For the Lakers, James (35/10/8), Davis (24/12/3), and Reaves (18/5/6) all contributed significantly. The Celtics were led by Tatum's 28 points, while Jaylen Brown added 22 points and 9 rebounds.",
+      "\"That was a playoff-level game,\" Lakers coach Darvin Ham said in the post-game press conference. \"Both teams played with incredible intensity. I'm proud of how our guys responded when we were down.\""
+    ],
+    "metadata": {
+      "description": "Game recap and highlights",
+      "author": "By ESPN Staff",
+      "keywords": "NBA, Lakers, Celtics, basketball",
+      "category": "NBA"
+    }
+  }
+]

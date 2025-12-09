@@ -1,0 +1,12 @@
+[
+  {
+    "url": "https://www.espn.com/nba/story/_/id/1234567/sample-game-recap",
+    "timestamp": "2023-12-01T20:00:00Z",
+    "title": "Sample Game Recap"
+  },
+  {
+    "url": "https://www.espn.com/nba/story/_/id/7654321/another-game-story",
+    "timestamp": "2023-12-02T19:30:00Z",
+    "title": "Another Game Story"
+  }
+]
